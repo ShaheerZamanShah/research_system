@@ -1,0 +1,48 @@
+# Core LLM & Orchestration
+langchain>=0.2.0
+langchain-openai>=0.1.0
+langchain-community>=0.2.0
+langgraph>=0.1.0
+
+# Vector DB & Retrieval
+faiss-cpu>=1.7.4
+rank-bm25>=0.2.2
+
+# Reranking
+sentence-transformers>=2.7.0
+
+# API
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+httpx>=0.27.0
+
+# Frontend
+streamlit>=1.35.0
+
+# Validation
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+
+# Logging
+loguru>=0.7.2
+
+# Utilities
+python-dotenv>=1.0.0
+aiohttp>=3.9.5
+arxiv>=2.1.0
+beautifulsoup4>=4.12.3
+requests>=2.32.0
+numpy>=1.26.4
+tiktoken>=0.7.0
+nest-asyncio>=1.6.0
+ddgs>=7.0.0
+
+# Testing
+pytest>=8.2.0
+pytest-asyncio>=0.23.7
+
+# Optional caching
+redis>=5.0.4
+
+# OpenAI
+openai>=1.30.0
